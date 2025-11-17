@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Lansarea platformei ICAR pentru anul 2025",
+    "titleRu": "Запуск платформы ICAR на 2025 год",
+    "date": "2025-01-15",
+    "category": "Anunț important",
+    "categoryRu": "Важное объявление",
+    "summary": "Suntem bucuroși să anunțăm lansarea oficială a platformei ICAR pentru noul an școlar. Platforma oferă resurse educaționale și suport psihologic pentru elevi și profesori.",
+    "summaryRu": "Мы рады объявить официальный запуск платформы ICAR на новый учебный год. Платформа предлагает образовательные ресурсы и психологическую поддержку для учащихся и преподавателей.",
+    "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800"
+  },
+  {
+    "id": 2,
+    "title": "Rezultatele concursului de matematică - Ediția 2024",
+    "titleRu": "Результаты математического конкурса - Выпуск 2024",
+    "date": "2024-12-10",
+    "category": "Rezultate",
+    "categoryRu": "Результаты",
+    "summary": "Au fost publicate rezultatele finale ale concursului național de matematică. Felicitări tuturor participanților pentru performanțele remarcabile!",
+    "summaryRu": "Опубликованы окончательные результаты национального конкурса по математике. Поздравляем всех участников с выдающимися достижениями!",
+    "imageUrl": "https://images.unsplash.com/photo-1596495578065-6e0763fa1178?w=800"
+  },
+  {
+    "id": 3,
+    "title": "Sesiune de consiliere psihologică gratuită",
+    "titleRu": "Бесплатная психологическая консультация",
+    "date": "2024-11-22",
+    "category": "Consiliere",
+    "categoryRu": "Консультация",
+    "summary": "În perioada 1-15 decembrie organizăm sesiuni de consiliere psihologică gratuită pentru elevi și părinți. Înscrierea se face online prin intermediul platformei.",
+    "summaryRu": "С 1 по 15 декабря мы организуем бесплатные психологические консультации для учащихся и родителей. Регистрация осуществляется онлайн через платформу.",
+    "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800"
+  },
+  {
+    "id": 4,
+    "title": "Workshop de dezvoltare personală pentru adolescenți",
+    "titleRu": "Мастер-класс по личностному развитию для подростков",
+    "date": "2024-10-18",
+    "category": "Eveniment",
+    "categoryRu": "Событие",
+    "summary": "Vă invităm la workshop-ul nostru interactiv despre dezvoltarea abilităților de comunicare și managementul emoțiilor. Participarea este gratuită.",
+    "summaryRu": "Приглашаем вас на наш интерактивный мастер-класс о развитии коммуникативных навыков и управлении эмоциями. Участие бесплатное."
+  },
+  {
+    "id": 5,
+    "title": "Deschiderea înscrierilor pentru concursul de științe",
+    "titleRu": "Открытие регистрации на научный конкурс",
+    "date": "2024-09-05",
+    "category": "Concurs",
+    "categoryRu": "Конкурс",
+    "summary": "Începe perioada de înscriere pentru concursul național de științe naturale. Elevii din clasele 5-12 pot participa până la data de 30 septembrie.",
+    "summaryRu": "Начинается период регистрации на национальный конкурс естественных наук. Учащиеся 5-12 классов могут участвовать до 30 сентября.",
+    "imageUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800"
+  }
+]
