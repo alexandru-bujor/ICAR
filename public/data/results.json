@@ -1,51 +1,63 @@
 [
   {
+    "id": "math-2024-results",
     "contestId": "math-2024",
+    "title": "Rezultate Concurs Național de Matematică 2024",
+    "titleRu": "Результаты Национального конкурса по математике 2024",
+    "date": "2024-03-15",
+    "summary": "Au fost publicate rezultatele concursului național de matematică pentru anul 2024. Felicitări tuturor participanților!",
+    "summaryRu": "Опубликованы результаты национального конкурса по математике 2024 года. Поздравляем всех участников!",
     "results": [
       {
         "place": 1,
         "participant": "Popescu Maria",
-        "school": "Colegiul Național „Mihai Eminescu", Chișinău",
+        "school": "Colegiul Național \"Mihai Eminescu\", Chișinău",
         "score": 98,
         "mention": "Premiul I"
       },
       {
         "place": 2,
         "participant": "Ivanov Andrei",
-        "school": "Liceul Teoretic „Alexandru cel Bun", Bălți",
+        "school": "Liceul Teoretic \"Alexandru cel Bun\", Bălți",
         "score": 95,
         "mention": "Premiul II"
       },
       {
         "place": 3,
         "participant": "Cojocaru Elena",
-        "school": "Colegiul Național „Spiru Haret", Chișinău",
+        "school": "Colegiul Național \"Spiru Haret\", Chișinău",
         "score": 92,
         "mention": "Premiul III"
       },
       {
         "place": 4,
         "participant": "Sidorov Dmitri",
-        "school": "Liceul Teoretic „Vasile Alecsandri", Ungheni",
+        "school": "Liceul Teoretic \"Vasile Alecsandri\", Ungheni",
         "score": 89,
         "mention": "Mențiune"
       },
       {
         "place": 5,
         "participant": "Rusu Ana",
-        "school": "Colegiul Național „Mihail Kogălniceanu", Cahul",
+        "school": "Colegiul Național \"Mihail Kogălniceanu\", Cahul",
         "score": 87,
         "mention": "Mențiune"
       }
     ]
   },
   {
+    "id": "art-2024-results",
     "contestId": "art-2024",
+    "title": "Rezultate Concurs de Arte Plastice 2024",
+    "titleRu": "Результаты конкурса изобразительного искусства 2024",
+    "date": "2024-02-20",
+    "summary": "S-au stabilit câștigătorii concursului de arte plastice. Lucrările au fost impresionante!",
+    "summaryRu": "Определены победители конкурса изобразительного искусства. Работы были впечатляющими!",
     "results": [
       {
         "place": 1,
         "participant": "Lebedev Sofia",
-        "school": "Școala de Arte „Ion Creangă", Chișinău",
+        "school": "Școala de Arte \"Ion Creangă\", Chișinău",
         "score": 96,
         "mention": "Marele Premiu"
       },
@@ -59,16 +71,48 @@
       {
         "place": 3,
         "participant": "Nicolaev Irina",
-        "school": "Colegiul de Arte „Alexei Mateevici", Chișinău",
+        "school": "Colegiul de Arte \"Alexei Mateevici\", Chișinău",
         "score": 91,
         "mention": "Premiul III"
       },
       {
         "place": 4,
         "participant": "Moraru Gabriel",
-        "school": "Liceul Teoretic „Lucian Blaga", Tiraspol",
+        "school": "Liceul Teoretic \"Lucian Blaga\", Tiraspol",
         "score": 88,
         "mention": "Mențiune specială"
+      }
+    ]
+  },
+  {
+    "id": "science-2024-results",
+    "contestId": "science-2024",
+    "title": "Rezultate Olimpiada de Științe Naturale 2024",
+    "titleRu": "Результаты олимпиады по естественным наукам 2024",
+    "date": "2024-01-10",
+    "summary": "Elevii au demonstrat cunoștințe remarcabile în domeniul științelor naturale.",
+    "summaryRu": "Учащиеся продемонстрировали замечательные знания в области естественных наук.",
+    "results": [
+      {
+        "place": 1,
+        "participant": "Dumitru Cristina",
+        "school": "Liceul Teoretic \"Ion Creangă\", Chișinău",
+        "score": 97,
+        "mention": "Premiul I"
+      },
+      {
+        "place": 2,
+        "participant": "Petrov Alexandru",
+        "school": "Colegiul Național \"Gaudeamus\", Bălți",
+        "score": 93,
+        "mention": "Premiul II"
+      },
+      {
+        "place": 3,
+        "participant": "Grosu Diana",
+        "school": "Liceul Teoretic \"Mihai Viteazul\", Cahul",
+        "score": 90,
+        "mention": "Premiul III"
       }
     ]
   }

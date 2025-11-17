@@ -33,7 +33,13 @@ export type ContestResultRow = {
 };
 
 export type ContestResults = {
+  id: string;
   contestId: string;
+  title: string;
+  titleRu?: string;
+  date: string;
+  summary: string;
+  summaryRu?: string;
   results: ContestResultRow[];
 };
 

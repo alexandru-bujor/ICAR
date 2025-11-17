@@ -2,17 +2,23 @@ import { Link } from 'react-router-dom';
 import { Hero } from '@/components/Hero';
 import { SectionTitle } from '@/components/SectionTitle';
 import { NewsCard } from '@/components/NewsCard';
+import { ResultCard } from '@/components/ResultCard';
+import { ContestCard } from '@/components/ContestCard';
 import { LoadingState } from '@/components/LoadingState';
 import { ErrorState } from '@/components/ErrorState';
 import { useJsonData } from '@/hooks/useJsonData';
-import { NewsItem } from '@/types';
+import { NewsItem, ContestResults, Contest } from '@/types';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Target, Users, Award } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const HomePage = () => {
   const { data: news, loading, error } = useJsonData<NewsItem[]>('/data/news.json');
+  const { data: results } = useJsonData<ContestResults[]>('/data/results.json');
+  const { data: contests } = useJsonData<Contest[]>('/data/contests.json');
   const { t } = useLanguage();
+
+  const upcomingContests = contests?.filter(c => c.status === 'în desfășurare' || c.status === 'în pregătire').slice(0, 3);
 
   return (
     <div>
@@ -110,52 +116,73 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* Concursuri */}
+      {/* Viitoare concursuri */}
       <section className="py-16 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionTitle 
-            title={t('Concursuri și competiții', 'Конкурсы и соревнования')}
+            title={t('Viitoare concursuri', 'Предстоящие конкурсы')}
             subtitle={t('Participă și demonstrează-ți talentul', 'Участвуй и демонстрируй свой талант')}
             centered
           />
           
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="bg-card p-6 rounded-lg border border-border">
-              <h3 className="text-xl font-semibold mb-3">
-                {t('Concursuri active', 'Активные конкурсы')}
-              </h3>
-              <p className="text-muted-foreground mb-4">
-                {t(
-                  'Descoperă concursurile disponibile în domenii precum matematică, științe, arte și programare. Fiecare concurs oferă oportunități de dezvoltare și recunoaștere.',
-                  'Откройте для себя доступные конкурсы в таких областях, как математика, наука, искусство и программирование. Каждый конкурс предлагает возможности для развития и признания.'
-                )}
+          {upcomingContests && upcomingContests.length > 0 ? (
+            <>
+              <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {upcomingContests.map((contest) => (
+                  <ContestCard key={contest.id} contest={contest} />
+                ))}
+              </div>
+              <div className="mt-8 text-center">
+                <Button asChild variant="outline" size="lg">
+                  <Link to="/concursuri">
+                    {t('Toate concursurile', 'Все конкурсы')}
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </Link>
+                </Button>
+              </div>
+            </>
+          ) : (
+            <div className="mt-12 text-center">
+              <p className="text-muted-foreground">
+                {t('În curând vor fi adăugate noi concursuri.', 'Скоро будут добавлены новые конкурсы.')}
               </p>
-              <Button asChild variant="default">
-                <Link to="/concursuri">
-                  {t('Vezi concursurile', 'Смотреть конкурсы')}
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
             </div>
+          )}
+        </div>
+      </section>
 
-            <div className="bg-card p-6 rounded-lg border border-border">
-              <h3 className="text-xl font-semibold mb-3">
-                {t('Rezultate și premii', 'Результаты и призы')}
-              </h3>
-              <p className="text-muted-foreground mb-4">
-                {t(
-                  'Consultă clasamentele și rezultatele concursurilor anterioare. Participanții de top primesc diplome, premii și recunoaștere oficială.',
-                  'Просматривайте рейтинги и результаты предыдущих конкурсов. Лучшие участники получают дипломы, призы и официальное признание.'
-                )}
+      {/* Ultimele rezultate */}
+      <section className="py-16 bg-muted/30">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionTitle 
+            title={t('Ultimele rezultate', 'Последние результаты')}
+            subtitle={t('Rezultatele recente ale concursurilor', 'Недавние результаты конкурсов')}
+            centered
+          />
+          
+          {results && results.length > 0 ? (
+            <>
+              <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {results.slice(0, 3).map((result) => (
+                  <ResultCard key={result.id} result={result} />
+                ))}
+              </div>
+              <div className="mt-8 text-center">
+                <Button asChild variant="outline" size="lg">
+                  <Link to="/rezultate">
+                    {t('Toate rezultatele', 'Все результаты')}
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </Link>
+                </Button>
+              </div>
+            </>
+          ) : (
+            <div className="mt-12 text-center">
+              <p className="text-muted-foreground">
+                {t('Rezultatele vor fi publicate în curând.', 'Результаты будут опубликованы в ближайшее время.')}
               </p>
-              <Button asChild variant="outline">
-                <Link to="/rezultate">
-                  {t('Vezi rezultatele', 'Смотреть результаты')}
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Link>
-              </Button>
             </div>
-          </div>
+          )}
         </div>
       </section>
 
