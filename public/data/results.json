@@ -1,0 +1,75 @@
+[
+  {
+    "contestId": "math-2024",
+    "results": [
+      {
+        "place": 1,
+        "participant": "Popescu Maria",
+        "school": "Colegiul Național „Mihai Eminescu", Chișinău",
+        "score": 98,
+        "mention": "Premiul I"
+      },
+      {
+        "place": 2,
+        "participant": "Ivanov Andrei",
+        "school": "Liceul Teoretic „Alexandru cel Bun", Bălți",
+        "score": 95,
+        "mention": "Premiul II"
+      },
+      {
+        "place": 3,
+        "participant": "Cojocaru Elena",
+        "school": "Colegiul Național „Spiru Haret", Chișinău",
+        "score": 92,
+        "mention": "Premiul III"
+      },
+      {
+        "place": 4,
+        "participant": "Sidorov Dmitri",
+        "school": "Liceul Teoretic „Vasile Alecsandri", Ungheni",
+        "score": 89,
+        "mention": "Mențiune"
+      },
+      {
+        "place": 5,
+        "participant": "Rusu Ana",
+        "school": "Colegiul Național „Mihail Kogălniceanu", Cahul",
+        "score": 87,
+        "mention": "Mențiune"
+      }
+    ]
+  },
+  {
+    "contestId": "art-2024",
+    "results": [
+      {
+        "place": 1,
+        "participant": "Lebedev Sofia",
+        "school": "Școala de Arte „Ion Creangă", Chișinău",
+        "score": 96,
+        "mention": "Marele Premiu"
+      },
+      {
+        "place": 2,
+        "participant": "Tănase Victor",
+        "school": "Liceul de Arte Plastice, Bălți",
+        "score": 94,
+        "mention": "Premiul II"
+      },
+      {
+        "place": 3,
+        "participant": "Nicolaev Irina",
+        "school": "Colegiul de Arte „Alexei Mateevici", Chișinău",
+        "score": 91,
+        "mention": "Premiul III"
+      },
+      {
+        "place": 4,
+        "participant": "Moraru Gabriel",
+        "school": "Liceul Teoretic „Lucian Blaga", Tiraspol",
+        "score": 88,
+        "mention": "Mențiune specială"
+      }
+    ]
+  }
+]

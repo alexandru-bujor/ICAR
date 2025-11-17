@@ -1,0 +1,62 @@
+[
+  {
+    "id": "math-2024",
+    "name": "Concursul Național de Matematică",
+    "nameRu": "Национальный математический конкурс",
+    "year": 2024,
+    "topic": "Algebră și Geometrie",
+    "topicRu": "Алгебра и Геометрия",
+    "status": "încheiat",
+    "statusRu": "завершен",
+    "description": "Concurs destinat elevilor din clasele 7-12, cu probleme de algebră, geometrie și analiză matematică. Evaluarea se face pe bază de punctaj acumulat din proba scrisă și testul teoretic.",
+    "descriptionRu": "Конкурс для учащихся 7-12 классов с задачами по алгебре, геометрии и математическому анализу. Оценка производится на основе баллов, накопленных из письменного теста и теоретического экзамена."
+  },
+  {
+    "id": "science-2025",
+    "name": "Olimpiada de Științe Naturale",
+    "nameRu": "Олимпиада по естественным наукам",
+    "year": 2025,
+    "topic": "Biologie, Chimie, Fizică",
+    "topicRu": "Биология, Химия, Физика",
+    "status": "în desfășurare",
+    "statusRu": "в процессе",
+    "description": "Competiție interdisciplinară pentru elevii pasionați de științe. Probele includ teste teoretice și experimente practice în toate cele trei domenii.",
+    "descriptionRu": "Междисциплинарное соревнование для учащихся, увлеченных наукой. Испытания включают теоретические тесты и практические эксперименты во всех трех областях."
+  },
+  {
+    "id": "literature-2025",
+    "name": "Concursul de Creație Literară",
+    "nameRu": "Конкурс литературного творчества",
+    "year": 2025,
+    "topic": "Proză și Poezie",
+    "topicRu": "Проза и Поэзия",
+    "status": "în pregătire",
+    "statusRu": "в подготовке",
+    "description": "Concurs dedicat tinerilor scriitori. Participanții pot trimite opere originale în limba română sau rusă. Premiile includ publicarea lucrărilor câștigătoare.",
+    "descriptionRu": "Конкурс для молодых писателей. Участники могут представить оригинальные произведения на румынском или русском языке. Призы включают публикацию победителей."
+  },
+  {
+    "id": "art-2024",
+    "name": "Festival de Artă și Creativitate",
+    "nameRu": "Фестиваль искусства и творчества",
+    "year": 2024,
+    "topic": "Pictură, Sculptură, Artă Digitală",
+    "topicRu": "Живопись, Скульптура, Цифровое искусство",
+    "status": "încheiat",
+    "statusRu": "завершен",
+    "description": "Festival anual care celebrează talentul artistic al tinerilor. Lucrările sunt expuse într-o galerie virtuală și juriul acordă premii pentru originalitate și tehnică.",
+    "descriptionRu": "Ежегодный фестиваль, посвященный художественному таланту молодежи. Работы выставляются в виртуальной галерее, жюри присуждает призы за оригинальность и технику."
+  },
+  {
+    "id": "programming-2025",
+    "name": "Hackathon ICAR - Inovație Tehnologică",
+    "nameRu": "Хакатон ICAR - Технологические инновации",
+    "year": 2025,
+    "topic": "Programare și Dezvoltare Software",
+    "topicRu": "Программирование и разработка ПО",
+    "status": "în pregătire",
+    "statusRu": "в подготовке",
+    "description": "Competiție de programare de 48 de ore unde echipele dezvoltă soluții inovatoare pentru problemele educaționale. Toate nivelurile de experiență sunt binevenite.",
+    "descriptionRu": "48-часовое соревнование по программированию, где команды разрабатывают инновационные решения для образовательных задач. Приветствуются все уровни опыта."
+  }
+]
