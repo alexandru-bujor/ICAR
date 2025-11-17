@@ -109,6 +109,119 @@ const HomePage = () => {
           )}
         </div>
       </section>
+
+      {/* Concursuri */}
+      <section className="py-16 bg-background">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionTitle 
+            title={t('Concursuri și competiții', 'Конкурсы и соревнования')}
+            subtitle={t('Participă și demonstrează-ți talentul', 'Участвуй и демонстрируй свой талант')}
+            centered
+          />
+          
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="bg-card p-6 rounded-lg border border-border">
+              <h3 className="text-xl font-semibold mb-3">
+                {t('Concursuri active', 'Активные конкурсы')}
+              </h3>
+              <p className="text-muted-foreground mb-4">
+                {t(
+                  'Descoperă concursurile disponibile în domenii precum matematică, științe, arte și programare. Fiecare concurs oferă oportunități de dezvoltare și recunoaștere.',
+                  'Откройте для себя доступные конкурсы в таких областях, как математика, наука, искусство и программирование. Каждый конкурс предлагает возможности для развития и признания.'
+                )}
+              </p>
+              <Button asChild variant="default">
+                <Link to="/concursuri">
+                  {t('Vezi concursurile', 'Смотреть конкурсы')}
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Link>
+              </Button>
+            </div>
+
+            <div className="bg-card p-6 rounded-lg border border-border">
+              <h3 className="text-xl font-semibold mb-3">
+                {t('Rezultate și premii', 'Результаты и призы')}
+              </h3>
+              <p className="text-muted-foreground mb-4">
+                {t(
+                  'Consultă clasamentele și rezultatele concursurilor anterioare. Participanții de top primesc diplome, premii și recunoaștere oficială.',
+                  'Просматривайте рейтинги и результаты предыдущих конкурсов. Лучшие участники получают дипломы, призы и официальное признание.'
+                )}
+              </p>
+              <Button asChild variant="outline">
+                <Link to="/rezultate">
+                  {t('Vezi rezultatele', 'Смотреть результаты')}
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Link>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact și informații */}
+      <section className="py-16 bg-muted/30">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionTitle 
+            title={t('Contactează-ne', 'Свяжитесь с нами')}
+            subtitle={t('Suntem aici să te ajutăm', 'Мы здесь, чтобы помочь вам')}
+            centered
+          />
+          
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="text-center">
+              <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 text-primary mb-4">
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <h3 className="font-semibold mb-2">Email</h3>
+              <p className="text-sm text-muted-foreground">contact@icar.md</p>
+              <p className="text-sm text-muted-foreground">info@icar.md</p>
+            </div>
+
+            <div className="text-center">
+              <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 text-primary mb-4">
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+              </div>
+              <h3 className="font-semibold mb-2">
+                {t('Telefon', 'Телефон')}
+              </h3>
+              <p className="text-sm text-muted-foreground">+373 22 123 456</p>
+              <p className="text-sm text-muted-foreground">+373 69 123 456</p>
+            </div>
+
+            <div className="text-center">
+              <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary/10 text-primary mb-4">
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <h3 className="font-semibold mb-2">
+                {t('Adresă', 'Адрес')}
+              </h3>
+              <p className="text-sm text-muted-foreground">
+                {t('str. Ștefan cel Mare 123', 'ул. Штефан чел Маре 123')}
+              </p>
+              <p className="text-sm text-muted-foreground">
+                {t('Chișinău, Moldova', 'Кишинев, Молдова')}
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-8 text-center">
+            <Button asChild size="lg">
+              <Link to="/contact">
+                {t('Formular de contact', 'Форма обратной связи')}
+                <ArrowRight className="ml-2 h-5 w-5" />
+              </Link>
+            </Button>
+          </div>
+        </div>
+      </section>
     </div>
   );
 };
